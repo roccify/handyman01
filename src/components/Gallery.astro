@@ -1,0 +1,42 @@
+---
+import content from '../data/content.json';
+const gallery = content.gallery || [];
+const showGallery = gallery.length > 0;
+---
+
+{showGallery && (
+  <section class="py-12 md:py-18 bg-white">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+
+      <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-8">
+        <div data-aos="fade-up">
+          <div class="section-label text-gray-400 mb-4">Articles from the Workshop</div>
+          <h2 class="font-display leading-none" style="font-size: clamp(2.8rem, 5vw, 4.5rem); letter-spacing: 0.02em; text-transform: uppercase;">
+            Latest Handyman Work
+          </h2>
+        </div>
+        <a href="/contact" class="inline-flex items-center gap-2 btn-amber px-5 py-2.5 text-sm font-bold self-start sm:self-auto" data-aos="fade-up">
+          Get a Free Quote
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-5">
+        {gallery.map((item, i) => (
+          <div class="group overflow-hidden bg-gray-100" data-aos="fade-up" data-aos-delay={String((i % 3) * 100)}>
+            <div class="relative overflow-hidden" style="padding-bottom: 70%;">
+              <img
+                src={item.url}
+                alt={item.alt}
+                class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                onerror="this.style.display='none'"
+              />
+              <div class="absolute bottom-0 left-0 right-0 h-0.5 scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left" style="background:var(--amber);"></div>
+            </div>
+          </div>
+        ))}
+      </div>
+
+    </div>
+  </section>
+)}

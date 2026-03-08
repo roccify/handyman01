@@ -1,0 +1,30 @@
+---
+import content from '../data/content.json';
+const { headline, steps } = content.howItWorks;
+---
+
+<section class="py-14 md:py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+
+    <div class="section-label text-gray-400 mb-4" data-aos="fade-up">The Process</div>
+    <h2 class="font-display leading-none mb-12" style="font-size: clamp(2.8rem, 5vw, 4.5rem); letter-spacing: 0.02em; text-transform: uppercase;" data-aos="fade-up" data-aos-delay="100">
+      {headline}
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-px bg-gray-200">
+      {steps.map((step, i) => (
+        <div class="bg-white p-8 md:p-10 group hover:bg-amber-50 transition-colors" data-aos="fade-up" data-aos-delay={String(i * 150)}>
+          <div class="font-display leading-none mb-5 select-none" style="font-size: 4.5rem; letter-spacing: 0.02em; color: #d1d5db;">
+            {step.number}
+          </div>
+          <div class="w-10 h-0.5 mb-4" style="background:var(--amber);"></div>
+          <h3 class="font-display text-gray-900 mb-3 leading-tight" style="font-size: 1.4rem; letter-spacing: 0.02em; text-transform: uppercase;">
+            {step.title}
+          </h3>
+          <p class="text-gray-600 leading-relaxed text-sm">{step.description}</p>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>

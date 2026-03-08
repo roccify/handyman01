@@ -1,0 +1,30 @@
+---
+import content from '../data/content.json';
+import Icon from './Icon.astro';
+const items = content.whyChooseUs;
+---
+
+<section class="relative grain overflow-hidden" style="background: #0a0a0a; padding: 3.5rem 0 4rem;">
+  <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+
+    <div class="section-label text-gray-500 mb-4" data-aos="fade-up">Why Choose Us</div>
+    <h2 class="font-display text-white leading-none mb-10" style="font-size: clamp(2.2rem, 4vw, 3.5rem); letter-spacing: 0.02em; text-transform: uppercase;" data-aos="fade-up" data-aos-delay="100">
+      Why Customers Choose ReliableFix
+    </h2>
+
+    <!-- 2x2 grid like WordPress theme dark service cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-px bg-white/5">
+      {items.map((item, i) => (
+        <div class="bg-black/30 p-8 flex flex-col gap-4 hover:bg-white/5 transition-colors group" data-aos="fade-up" data-aos-delay={String(i * 100)}>
+          <div class="w-12 h-12 flex items-center justify-center flex-shrink-0" style="background:var(--amber);">
+            <Icon name={item.icon} class="w-6 h-6 text-black" />
+          </div>
+          <h3 class="font-display text-white leading-tight text-xl" style="letter-spacing:0.03em; text-transform:uppercase;">{item.text}</h3>
+          <div class="w-8 h-0.5" style="background:var(--amber);"></div>
+          <p class="text-gray-500 text-sm leading-relaxed">Fully licensed handyman professionals serving Rochester homeowners with reliable, on-time service and transparent pricing.</p>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>

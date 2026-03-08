@@ -1,0 +1,16 @@
+---
+import content from '../data/content.json';
+const sa = content.serviceArea;
+---
+<section class="py-10 md:py-14 bg-gray-50 border-t border-gray-100">
+  <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+    <div class="section-label text-gray-400 mb-6">Coverage</div>
+    <h2 class="font-display leading-none mb-6" style="font-size: clamp(2rem, 3vw, 3rem); letter-spacing: 0.02em; text-transform: uppercase;">{sa.headline}</h2>
+    <p class="text-gray-500 mb-6 max-w-xl">{sa.subheadline}</p>
+    <div class="flex flex-wrap gap-2">
+      {sa.cities.map((city) => (
+        <span class="px-3 py-1.5 bg-white border border-gray-200 text-gray-600 text-sm font-medium">{city}</span>
+      ))}
+    </div>
+  </div>
+</section>

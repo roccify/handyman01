@@ -1,0 +1,40 @@
+---
+import content from '../data/content.json';
+const cta = content.ctaBanner;
+---
+
+<section class="relative grain overflow-hidden" style="background: #0a0a0a; height: 320px; max-height: 320px;">
+  <div class="absolute inset-0" style={`background: ${cta.image.fallback};`}></div>
+  <img
+    src={cta.image.url}
+    alt={cta.image.alt}
+    class="absolute inset-0 w-full h-full object-cover"
+    style="object-position: center 35%;"
+    loading="lazy"
+    onerror="this.style.display='none'"
+  />
+  <div class="absolute inset-0" style="background: rgba(10,10,10,0.87);"></div>
+  <div class="absolute bottom-0 left-0 right-0 h-16" style="background: linear-gradient(to bottom, transparent, #0a0a0a);"></div>
+  <div class="absolute left-0 top-0 bottom-0 w-1.5" style="background:var(--amber);"></div>
+
+  <div class="absolute inset-0 flex items-center z-10">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 w-full">
+      <div class="max-w-3xl">
+        <div class="section-label text-gray-400 mb-3" data-aos="fade-up">Get Started Today</div>
+        <h2 class="font-display text-white leading-none mb-3" style="font-size: clamp(2rem, 4.5vw, 4rem); letter-spacing: 0.02em; text-transform: uppercase;" data-aos="fade-up" data-aos-delay="100">
+          {cta.headline}
+        </h2>
+        <p class="text-gray-400 mb-5 max-w-xl text-sm" data-aos="fade-up" data-aos-delay="200">{cta.subheadline}</p>
+        <div class="flex flex-col sm:flex-row gap-3" data-aos="fade-up" data-aos-delay="300">
+          <a href={cta.ctaPrimary.href} class="btn-amber inline-flex items-center px-6 py-3 font-bold text-sm tracking-wide">
+            {cta.ctaPrimary.label}
+            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+          </a>
+          <a href={cta.ctaSecondary.href} class="btn-ghost inline-flex items-center justify-center px-6 py-3 font-bold text-sm">
+            {cta.ctaSecondary.label}
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

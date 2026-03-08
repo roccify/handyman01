@@ -1,0 +1,73 @@
+---
+import content from '../data/content.json';
+import Icon from './Icon.astro';
+
+const displayIds = content.homepageServiceIds;
+const services = content.services.filter(s => displayIds.includes(s.id));
+---
+
+<section class="py-12 md:py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+
+    <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-10">
+      <div data-aos="fade-up">
+        <div class="section-label text-gray-400 mb-4">What We Do</div>
+        <h2 class="font-display leading-none" style="font-size: clamp(3rem, 6vw, 5rem); letter-spacing: 0.02em; text-transform: uppercase;">
+          Our Services
+        </h2>
+      </div>
+      <a href="/services" class="inline-flex items-center gap-2 text-sm font-semibold text-gray-500 hover:text-gray-900 transition-colors self-start lg:self-auto mb-2" data-aos="fade-up">
+        View all details
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+      </a>
+    </div>
+
+    <!-- 2-col mobile, 3-col desktop — 6 photo cards -->
+    <div class="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
+      {services.map((service, i) => (
+        <a
+          href={`/services#${service.id}`}
+          class="group bg-white overflow-hidden flex flex-col hover:shadow-xl transition-all duration-300"
+          data-aos="fade-up"
+          data-aos-delay={String((i % 3) * 100)}
+        >
+          <!-- Photo -->
+          <div class="relative overflow-hidden" style={`background: ${service.image.fallback}; height: 180px;`}>
+            <img
+              src={service.image.url}
+              alt={service.image.alt}
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              onerror="this.style.display='none'"
+            />
+            <!-- Amber top border -->
+            <div class="absolute top-0 left-0 right-0 h-0.5" style="background:var(--amber);"></div>
+            <!-- Number badge -->
+            <div class="absolute top-3 right-3 font-display text-white/70 leading-none select-none" style="font-size: 2rem; letter-spacing: 0.05em;">
+              0{i+1}
+            </div>
+          </div>
+
+          <!-- Content -->
+          <div class="p-5 flex flex-col flex-1 border border-t-0 border-gray-100 group-hover:border-amber-200 transition-colors">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-7 h-7 flex items-center justify-center flex-shrink-0" style="background:var(--amber);">
+                <Icon name={service.icon} class="w-3.5 h-3.5 text-black" />
+              </div>
+              <h3 class="font-display text-gray-900 leading-tight group-hover:text-amber-700 transition-colors" style="font-size: clamp(0.9rem, 1.8vw, 1.05rem); letter-spacing: 0.03em; text-transform: uppercase;">
+                {service.name}
+              </h3>
+            </div>
+            <p class="hidden md:block text-gray-400 text-sm leading-relaxed flex-1">
+              {service.shortDescription}
+            </p>
+            <span class="inline-flex items-center gap-1 text-sm font-semibold mt-3 transition-all" style="color:var(--amber);">
+              Read More
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+            </span>
+          </div>
+        </a>
+      ))}
+    </div>
+
+  </div>
+</section>

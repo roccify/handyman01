@@ -1,0 +1,438 @@
+{
+  "_INSTRUCTIONS": "REPLACE ALL DEMO DATA BELOW WITH CLIENT INFO. Business name, phone, email, address, hours, services, testimonials, FAQ, images -- everything must be customized. Delete this field when done.",
+  "businessName": "ReliableFix Handyman Services",
+  "shortName": "ReliableFix",
+  "tagline": "Rochester's Trusted Handyman Team Since 2014",
+  "accentColor": "amber",
+  "foundedYear": 2014,
+  "contact": {
+    "phoneDisplay": "(585) 331-4721",
+    "phoneClick": "tel:+15853314721",
+    "email": "info@reliablefixrochester.com",
+    "address": "85 Mushroom Blvd, Rochester, NY 14623",
+    "mapCaption": "Proudly serving Rochester and surrounding areas",
+    "serviceArea": "Rochester, NY and nearby towns including Irondequoit, Brighton, Webster, Greece, and Fairport",
+    "googleMapsEmbed": "https://maps.google.com/maps?q=85+Mushroom+Blvd,+Rochester,+NY+14623&t=&z=15&ie=UTF8&iwloc=&output=embed"
+  },
+  "hours": {
+    "weekdays": "Mon-Fri: 7:00 AM - 6:00 PM",
+    "saturday": "Sat: 8:00 AM - 3:00 PM",
+    "sunday": "Sun: By Appointment"
+  },
+  "social": {
+    "facebook": "https://facebook.com",
+    "instagram": "https://instagram.com",
+    "google": "https://google.com",
+    "yelp": "https://yelp.com"
+  },
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "Services", "href": "/services", "dropdown": true },
+    { "label": "About", "href": "/about" },
+    { "label": "Contact", "href": "/contact" }
+  ],
+  "heroes": {
+    "home": {
+      "headline": "Trusted & Reliable Handyman Services",
+      "subheadline": "Licensed, insured, and background-checked technicians serving Rochester since 2014. Flat-rate pricing, prompt scheduling, and work done right the first time.",
+      "ctaPrimary": { "label": "Book a Service", "href": "/contact" },
+      "ctaSecondary": { "label": "Call (585) 331-4721", "href": "tel:+15853314721" },
+      "image": {
+        "url": "/images/hero-home.jpg",
+        "alt": "Professional handyman working on a home repair project in Rochester NY",
+        "fallback": "linear-gradient(135deg, #1c1917 0%, #292524 100%)"
+      }
+    },
+    "services": {
+      "headline": "Our Services",
+      "subheadline": "Skilled handyman services for every room in your home — completed on time with transparent pricing.",
+      "image": {
+        "url": "/images/hero-services.jpg",
+        "alt": "Handyman carrying a professional tool bag on a job site in Rochester",
+        "fallback": "linear-gradient(135deg, #1c1917 0%, #292524 100%)"
+      }
+    },
+    "about": {
+      "headline": "About Us",
+      "subheadline": "Honesty, integrity, and experience — the foundation of everything we do.",
+      "image": {
+        "url": "/images/hero-about.jpg",
+        "alt": "ReliableFix handyman team ready to work in Rochester NY",
+        "fallback": "linear-gradient(135deg, #F5A623 0%, #E09515 100%)"
+      }
+    },
+    "contact": {
+      "headline": "Get in Touch",
+      "subheadline": "Request a free estimate or schedule a service. We respond within one business day.",
+      "image": {
+        "url": "/images/hero-contact.jpg",
+        "alt": "Handyman reviewing a job checklist before a home repair visit",
+        "fallback": "linear-gradient(135deg, #1c1917 0%, #292524 100%)"
+      }
+    }
+  },
+  "socialProof": [
+    { "text": "300+ Projects Completed", "icon": "trophy" },
+    { "text": "500+ Satisfied Clients", "icon": "star" },
+    { "text": "10+ Years Experience", "icon": "clock" },
+    { "text": "Free Estimates Available", "icon": "dollar" }
+  ],
+  "intro": {
+    "text": "ReliableFix Handyman Services provides licensed, multi-trade home repair and maintenance for homeowners across Rochester and Monroe County. From drywall patching and TV mounting to door repairs and deck restoration — we handle the to-do list so you don't have to."
+  },
+  "homepageServiceIds": [
+    "drywall-repair",
+    "tv-mounting",
+    "door-repair",
+    "furniture-assembly",
+    "faucet-fixture-replacement",
+    "deck-fence-repairs"
+  ],
+  "howItWorks": {
+    "headline": "How It Works",
+    "subheadline": "Getting your home fixed has never been easier. Here is what to expect from start to finish.",
+    "steps": [
+      {
+        "number": "1",
+        "title": "Request a Quote",
+        "description": "Call us or fill out our contact form. Describe the job and we will provide a flat-rate quote or schedule a free on-site estimate."
+      },
+      {
+        "number": "2",
+        "title": "We Schedule & Show Up",
+        "description": "We confirm a time that works for you and arrive on schedule with all necessary tools and materials to complete the job."
+      },
+      {
+        "number": "3",
+        "title": "Job Done. Guaranteed.",
+        "description": "We complete the work cleanly and correctly, walk you through what was done, and stand behind every job with our satisfaction guarantee."
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "drywall-repair",
+      "name": "Drywall Repair",
+      "shortDescription": "Patching holes, cracks, and water-damaged drywall for a seamless, paint-ready finish.",
+      "icon": "grid",
+      "image": {
+        "url": "/images/service-01.jpg",
+        "alt": "Handyman patching and finishing drywall in a Rochester home",
+        "fallback": "linear-gradient(135deg, #292524 0%, #F5A623 100%)"
+      },
+      "problem": [
+        "Holes, dents, and cracks in drywall are one of the most common home repair problems — and one of the most visible. Whether it is nail holes from moved artwork, damage from a doorknob, or water staining from a past leak, damaged walls make an entire room look neglected.",
+        "Many homeowners attempt DIY patches only to end up with visible lumps, mismatched texture, or paint that does not blend. The result looks worse than the original damage.",
+        "Leaving cracks or water-damaged drywall unaddressed can lead to further deterioration, mold risk, and a lower perceived value of your home."
+      ],
+      "solution": [
+        "We assess the size and cause of the damage before recommending the right repair approach — from simple spackling for small nail holes to full panel replacement for larger sections.",
+        "Our technicians use professional-grade joint compound, tape, and texture-matching tools to restore the surface so repairs are invisible after painting. We sand and prime every patch for a truly seamless finish.",
+        "We also address the underlying cause where possible — reinforcing hollow areas, treating minor moisture, and ensuring the repair holds long term."
+      ],
+      "benefits": [
+        "Seamless Finish — Invisible After Painting",
+        "Texture Matching for Any Wall Surface",
+        "Paint-Ready Results Same Day",
+        "Prevents Further Wall Deterioration"
+      ],
+      "keywords": ["drywall repair Rochester", "wall patching NY", "fix drywall holes Rochester"]
+    },
+    {
+      "id": "tv-mounting",
+      "name": "TV Mounting & Installation",
+      "shortDescription": "Secure wall mounting for flat-screen TVs with clean, concealed cable management.",
+      "icon": "sun",
+      "image": {
+        "url": "/images/service-02.jpg",
+        "alt": "Technician mounting a flat-screen TV on a living room wall in Rochester",
+        "fallback": "linear-gradient(135deg, #292524 0%, #F5A623 100%)"
+      },
+      "problem": [
+        "A poorly mounted TV is more than an eyesore. An unlevel install, a mount anchored into drywall without studs, or cables hanging loosely down the wall are all common results when mounting is rushed or done without the right tools.",
+        "Many homeowners underestimate the complexity — different wall types, mount compatibility, stud spacing, and cable routing all require knowledge and experience to handle correctly.",
+        "A TV that pulls away from the wall or falls is not just a costly loss — it is a serious safety risk, especially in homes with children."
+      ],
+      "solution": [
+        "We use a stud finder to locate proper anchor points and select the correct mount and hardware for your TV size, weight, and wall type — drywall, brick, or concrete.",
+        "Every install is leveled precisely and tested for stability before we leave. We offer optional in-wall or surface cable concealment for a completely clean aesthetic.",
+        "We also handle soundbar mounting, HDMI routing, and device setup so your system is ready to use the moment we walk out."
+      ],
+      "benefits": [
+        "Safe, Stud-Anchored Installation",
+        "Level Placement Guaranteed",
+        "Cords Concealed for a Clean Look",
+        "Compatible with All Wall Types"
+      ],
+      "keywords": ["TV mounting Rochester", "wall mount installer NY", "hide TV wires Rochester"]
+    },
+    {
+      "id": "door-repair",
+      "name": "Door Repair & Replacement",
+      "shortDescription": "Fixing misaligned, sticking, or damaged doors for proper function, security, and energy efficiency.",
+      "icon": "building",
+      "image": {
+        "url": "/images/service-03.jpg",
+        "alt": "Handyman repairing and re-hanging an exterior door on a Rochester home",
+        "fallback": "linear-gradient(135deg, #292524 0%, #F5A623 100%)"
+      },
+      "problem": [
+        "Doors that stick, fail to latch, or let in drafts are more than an annoyance. They signal alignment issues, worn hardware, or frame damage that will worsen over time if left unaddressed.",
+        "Exterior door gaps are a direct source of energy loss — cold Rochester winters make this especially costly. A door that does not seal properly can add significantly to your heating bills.",
+        "Damaged or misaligned doors also reduce home security, as latches and deadbolts rely on precise alignment to engage correctly."
+      ],
+      "solution": [
+        "We diagnose the root cause of door problems — whether it is hinge wear, frame settling, swelling wood, or damaged hardware — and fix it correctly rather than just forcing the door.",
+        "For interior doors we adjust hinges, plane edges, and replace latches. For exterior doors we also address weatherstripping, threshold seals, and frame integrity.",
+        "We install new prehung door units when replacement is the better option, handling framing adjustments, hardware installation, and weatherproofing from start to finish."
+      ],
+      "benefits": [
+        "Doors Close, Latch, and Lock Correctly",
+        "Improved Energy Efficiency and Draft Sealing",
+        "Interior and Exterior Door Expertise",
+        "New Hardware and Locks Available"
+      ],
+      "keywords": ["door repair Rochester", "fix door hinge NY", "front door replacement Rochester"]
+    },
+    {
+      "id": "furniture-assembly",
+      "name": "Furniture Assembly",
+      "shortDescription": "Fast, professional assembly of flat-pack furniture — beds, dressers, shelving, and more.",
+      "icon": "ruler",
+      "image": {
+        "url": "/images/service-04.jpg",
+        "alt": "Handyman assembling flat-pack furniture in a Rochester bedroom",
+        "fallback": "linear-gradient(135deg, #292524 0%, #F5A623 100%)"
+      },
+      "problem": [
+        "Flat-pack furniture looks simple in the store but often becomes a multi-hour frustration at home. Confusing instructions, missing hardware, and parts that almost align correctly are the norm rather than the exception.",
+        "Furniture assembled incorrectly can be unstable, void manufacturer warranties, or result in stripped screws and misaligned panels that cannot easily be undone.",
+        "For larger items like bed frames, wardrobes, and outdoor furniture sets, assembly requires two people and often tools most homeowners do not have on hand."
+      ],
+      "solution": [
+        "We assemble any brand of flat-pack furniture — IKEA, Wayfair, Amazon, or store-purchased — following manufacturer specs with attention to stability and finish quality.",
+        "Our technicians bring all necessary tools and complete most single-item assemblies in under an hour. Multi-room or full apartment setups are handled efficiently with a checklist approach.",
+        "We double-check every joint, fastener, and drawer slide before calling the job complete — ensuring nothing wobbles, squeaks, or fails after we leave."
+      ],
+      "benefits": [
+        "Any Brand or Style Assembled",
+        "Faster and Less Stressful Than DIY",
+        "Stable, Safe Results Every Time",
+        "Wall Anchoring for Child Safety Available"
+      ],
+      "keywords": ["furniture assembly Rochester", "IKEA assembly NY", "handyman for assembly Rochester"]
+    },
+    {
+      "id": "faucet-fixture-replacement",
+      "name": "Faucet & Fixture Replacement",
+      "shortDescription": "Replacing leaking faucets, showerheads, and bathroom fixtures cleanly and correctly.",
+      "icon": "droplet",
+      "image": {
+        "url": "/images/service-05.jpg",
+        "alt": "Handyman replacing a kitchen faucet in a Rochester home",
+        "fallback": "linear-gradient(135deg, #292524 0%, #F5A623 100%)"
+      },
+      "problem": [
+        "A dripping faucet wastes thousands of gallons of water per year and raises your utility bills noticeably. Worn washers, corroded valve seats, and failed cartridges are the most common causes — all fixable without replacing the entire fixture.",
+        "Outdated or rusty fixtures also bring down the look of an otherwise clean kitchen or bathroom. A simple swap can modernize a space without a full renovation.",
+        "DIY fixture replacement often results in cross-threaded supply lines, failed seals, or supply valves that will not close — turning a simple job into a minor flood."
+      ],
+      "solution": [
+        "We replace kitchen faucets, bathroom faucets, showerheads, and under-sink fixtures using client-supplied units or hardware we source at cost. We shut off supply lines, disconnect old fixtures cleanly, and install new ones with proper seals and torque.",
+        "Every replacement is tested for leaks under normal pressure before we leave. We also check supply line condition and replace flexible hoses that show wear.",
+        "For touchless or filtration faucets with additional connections, we handle the full install including any required supply line upgrades."
+      ],
+      "benefits": [
+        "Stops Leaks and Reduces Water Bills",
+        "Modernizes Kitchen or Bathroom Instantly",
+        "Leak-Tested Before We Leave",
+        "Prevents Long-Term Water Damage"
+      ],
+      "keywords": ["faucet replacement Rochester", "showerhead install NY", "bathroom fixture handyman Rochester"]
+    },
+    {
+      "id": "deck-fence-repairs",
+      "name": "Deck & Fence Repairs",
+      "shortDescription": "Restoring loose boards, rotted sections, and leaning fences to safe, attractive condition.",
+      "icon": "leaf",
+      "image": {
+        "url": "/images/service-06.jpg",
+        "alt": "Handyman repairing deck boards and reinforcing fence posts in Rochester backyard",
+        "fallback": "linear-gradient(135deg, #292524 0%, #F5A623 100%)"
+      },
+      "problem": [
+        "Rochester's freeze-thaw cycles are hard on outdoor wood. Deck boards warp and loosen, posts heave, and fence panels rot or lean — often within just a few seasons of installation if the original build used untreated lumber.",
+        "Loose deck boards and unstable railings are genuine safety hazards. A railing that gives way or a board that snaps underfoot can cause serious injury, especially for children and elderly family members.",
+        "Deferred maintenance on outdoor structures is expensive. What starts as a few loose screws becomes rotted joists and full board replacement within a season or two."
+      ],
+      "solution": [
+        "We assess the full condition of your deck or fence before recommending targeted repairs — replacing only what needs to go rather than pushing unnecessary full replacements.",
+        "Deck repairs include board replacement, screw and fastener upgrades, railing reinforcement, and ledger board inspection. Fence repairs cover post resetting, panel replacement, and hardware upgrades.",
+        "We use exterior-rated materials matched to your existing structure and offer optional staining or sealing as part of the same visit for maximum protection going forward."
+      ],
+      "benefits": [
+        "Safe, Stable Decks and Fences",
+        "Extends Outdoor Structure Life by Years",
+        "Matched Materials for Seamless Repairs",
+        "Optional Staining and Sealing Available"
+      ],
+      "keywords": ["deck repair Rochester", "fix wood fence NY", "handyman for deck Rochester"]
+    }
+  ],
+  "whyChooseUs": [
+    { "icon": "shield", "text": "NY Licensed & Fully Insured" },
+    { "icon": "clock", "text": "On-Time Scheduling Guaranteed" },
+    { "icon": "document", "text": "Transparent Flat-Rate Pricing" },
+    { "icon": "check", "text": "Background-Checked Technicians" }
+  ],
+  "testimonials": [
+    {
+      "text": "They mounted our TV, patched two drywall holes, and replaced a bathroom faucet all in one visit. Everything was done cleanly and the price matched the quote exactly. Outstanding work.",
+      "name": "Shona J.",
+      "location": "Rochester, NY",
+      "rating": 5
+    },
+    {
+      "text": "Our front door had been sticking for months. They diagnosed the issue, planed the frame, replaced the weatherstripping, and it closes perfectly now. Quick, professional, and fairly priced.",
+      "name": "Chris M.",
+      "location": "Brighton, NY",
+      "rating": 5
+    },
+    {
+      "text": "Hired ReliableFix to assemble a full bedroom set and mount shelving in my new apartment. They finished everything in under three hours. I will not bother with DIY again.",
+      "name": "Lisa D.",
+      "location": "Irondequoit, NY",
+      "rating": 5
+    }
+  ],
+  "ctaBanner": {
+    "headline": "Need a Handyman in Rochester?",
+    "subheadline": "Licensed, insured, and ready to tackle your to-do list. Get a flat-rate quote with no obligation.",
+    "ctaPrimary": { "label": "Book a Service", "href": "/contact" },
+    "ctaSecondary": { "label": "Call (585) 331-4721", "href": "tel:+15853314721" },
+    "image": {
+      "url": "/images/cta-banner.jpg",
+      "alt": "ReliableFix handyman completing an exterior repair on a Rochester property",
+      "fallback": "linear-gradient(135deg, #1c1917 0%, #292524 100%)"
+    }
+  },
+  "about": {
+    "originStory": [
+      "ReliableFix started in 2014 with a simple idea: Rochester homeowners deserve a handyman service that shows up on time, charges a fair price, and does the job right without the runaround.",
+      "What began as a one-man operation handling small repairs grew into a skilled team covering everything from drywall and fixtures to full exterior restorations. That growth came entirely from referrals — homeowners who trusted us with one job and called us back for every job after.",
+      "Today, ReliableFix is a licensed and insured multi-trade team serving Rochester, Irondequoit, Brighton, Webster, Greece, Fairport, and surrounding Monroe County communities. We are still locally owned, still background-checking every technician, and still answering the phone ourselves."
+    ],
+    "storyImage": {
+      "url": "/images/about-story.jpg",
+      "alt": "ReliableFix handyman reviewing a job checklist at a residential property in Rochester",
+      "fallback": "linear-gradient(135deg, #292524 0%, #F5A623 100%)"
+    },
+    "team": {
+      "description": "Our technicians bring an average of 8 years of field experience across multiple trades. Every team member holds the certifications required for their work, carries a valid NY Home Improvement Contractor License, and has passed a full background check. We are the kind of crew that wears shoe covers, lays down drop cloths, and leaves the job site cleaner than we found it.",
+      "image": {
+        "url": "/images/about-team.jpg",
+        "alt": "ReliableFix handyman team on a residential job in Rochester NY",
+        "fallback": "linear-gradient(135deg, #292524 0%, #F5A623 100%)"
+      }
+    },
+    "credentials": [
+      { "icon": "award", "text": "NY Home Improvement Contractor License" },
+      { "icon": "shield", "text": "General Liability Insurance" },
+      { "icon": "clipboard", "text": "EPA Lead-Safe Certification" },
+      { "icon": "check", "text": "Background-Checked Technicians" },
+      { "icon": "document", "text": "Flat-Rate Transparent Pricing" },
+      { "icon": "pin", "text": "Locally Owned Since 2014" }
+    ],
+    "quickFacts": [
+      { "number": "300+", "label": "Projects Completed" },
+      { "number": "500+", "label": "Satisfied Clients" },
+      { "number": "10+", "label": "Years in Business" },
+      { "number": "6", "label": "Trades Covered" }
+    ]
+  },
+  "contactForm": {
+    "contactEmail": "info@reliablefixrochester.com",
+    "heading": "Request a Free Estimate",
+    "subheading": "Tell us about your project and we will get back to you within one business day with a flat-rate quote or schedule a free on-site visit.",
+    "fields": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "message": "Describe the job (what needs fixing, approximate size, any photos you can share)"
+    },
+    "submitLabel": "Send Request"
+  },
+  "seo": {
+    "home": {
+      "title": "ReliableFix Handyman Services | Licensed Handyman in Rochester, NY",
+      "description": "Licensed and insured handyman services in Rochester, NY. Drywall repair, TV mounting, door repair, furniture assembly, faucet replacement, deck repairs and more.",
+      "ogImage": "/images/hero-home.jpg"
+    },
+    "services": {
+      "title": "Handyman Services | ReliableFix — Rochester, NY",
+      "description": "Professional handyman services in Rochester NY: drywall repair, TV mounting, door repair, furniture assembly, faucet replacement, and deck and fence repairs.",
+      "ogImage": "/images/hero-services.jpg"
+    },
+    "about": {
+      "title": "About Us | ReliableFix Handyman Services — Rochester, NY",
+      "description": "Locally owned since 2014. Licensed, insured, and background-checked handyman team serving Rochester and Monroe County.",
+      "ogImage": "/images/hero-about.jpg"
+    },
+    "contact": {
+      "title": "Contact Us | ReliableFix Handyman Services — Rochester, NY",
+      "description": "Request a free estimate from ReliableFix in Rochester, NY. Call (585) 331-4721 or fill out our contact form for prompt handyman service.",
+      "ogImage": "/images/hero-contact.jpg"
+    }
+  },
+  "footer": {
+    "copyright": "ReliableFix Handyman Services. All rights reserved."
+  },
+  "gallery": [
+    { "url": "/images/work-01.jpg", "alt": "Drywall patch and skim coat repair in a Rochester living room" },
+    { "url": "/images/work-02.jpg", "alt": "TV wall mount installation with concealed cables in a Rochester home" },
+    { "url": "/images/work-03.jpg", "alt": "Exterior front door replacement on a Rochester residential property" },
+    { "url": "/images/work-04.jpg", "alt": "Bedroom furniture assembly completed for a Rochester apartment" },
+    { "url": "/images/work-05.jpg", "alt": "Kitchen faucet replacement in a Rochester home" },
+    { "url": "/images/work-06.jpg", "alt": "Deck board repair and railing reinforcement in a Rochester backyard" }
+  ],
+  "faq": [
+    {
+      "question": "How much does a typical handyman job cost?",
+      "answer": "We offer flat-rate pricing for standard jobs like TV mounting, furniture assembly, and faucet replacement — you know the price before we start. For larger or more complex work like drywall repair or deck restoration, we provide a free on-site estimate with written pricing before any work begins."
+    },
+    {
+      "question": "Are your technicians licensed and insured?",
+      "answer": "Yes. ReliableFix holds a NY Home Improvement Contractor License and carries full general liability insurance. All technicians are background-checked and bring 5 or more years of field experience. We are happy to provide documentation on request."
+    },
+    {
+      "question": "How quickly can you schedule a job?",
+      "answer": "Most standard jobs can be scheduled within 1 to 3 business days. For urgent repairs, call us directly at (585) 331-4721 and we will do our best to accommodate same-day or next-day availability."
+    },
+    {
+      "question": "Do I need to supply the materials?",
+      "answer": "For most jobs, you can supply your own materials or we can source them for you at cost. For fixture replacements and hardware jobs, many clients prefer to purchase the specific product they want and have us install it. We will let you know what is needed when we provide your quote."
+    },
+    {
+      "question": "What areas do you serve?",
+      "answer": "We serve Rochester and surrounding Monroe and Ontario County communities including Irondequoit, Brighton, Webster, Greece, Fairport, Penfield, Pittsford, and Victor. Not sure if we cover your area? Give us a call."
+    }
+  ],
+  "serviceArea": {
+    "headline": "Serving the Greater Rochester Area",
+    "subheadline": "Licensed handyman services for homeowners across Rochester and Monroe County.",
+    "cities": [
+      "Rochester",
+      "Irondequoit",
+      "Brighton",
+      "Webster",
+      "Greece",
+      "Fairport",
+      "Penfield",
+      "Pittsford",
+      "Victor",
+      "Gates",
+      "Henrietta",
+      "Chili"
+    ]
+  }
+}
