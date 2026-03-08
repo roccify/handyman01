@@ -1,44 +1,55 @@
 ---
 import content from '../data/content.json';
-const testimonials = content.testimonials;
+const { testimonials } = content;
 ---
 
-<section class="py-14 md:py-20 bg-gray-50">
-  <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+<section id="testimonials" class="py-20" style="background:#f5f5f5;">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
 
-    <div class="text-center mb-10" data-aos="fade-up">
-      <div class="section-label text-gray-400 mb-4 justify-center">What Customers Think of Us</div>
-      <h2 class="font-display leading-none" style="font-size: clamp(2.8rem, 5vw, 4.5rem); letter-spacing: 0.02em; text-transform: uppercase;">
+    <!-- Centered heading -->
+    <div class="text-center mb-14">
+      <p class="uppercase text-xs tracking-widest text-gray-500 font-semibold mb-3">
+        WHAT CUSTOMERS THINK OF US
+      </p>
+      <h2 class="text-4xl font-bold text-gray-900">
         Honesty, Integrity & Experience
       </h2>
     </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-      {testimonials.map((t, i) => (
-        <div class="bg-white p-7 flex flex-col border-2 border-gray-100 hover:border-amber-400 hover:shadow-lg transition-all" data-aos="fade-up" data-aos-delay={String(i * 150)}>
-
-          <!-- Avatar circle + name like WP theme -->
+    <!-- 3 testimonial cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      {testimonials.map((t) => (
+        <div
+          class="bg-white p-6 shadow-md flex flex-col"
+          style="border: 1.5px solid #F2A93B;"
+        >
+          <!-- Avatar + name top -->
           <div class="flex flex-col items-center text-center mb-5">
-            <div class="w-16 h-16 rounded-full flex items-center justify-center font-display text-black text-2xl mb-3 flex-shrink-0" style="background:var(--amber); letter-spacing:0.05em;">
-              {t.name.charAt(0)}
-            </div>
+            <!-- Avatar circle -->
+            <div
+              class="w-16 h-16 rounded-full bg-gray-200 bg-cover bg-center mb-3"
+              style={`background-image:url('${t.avatar}');`}
+            ></div>
             <!-- Stars -->
-            <div class="flex gap-1 mb-2" style="color:var(--amber);">
+            <div class="flex gap-1 mb-2">
               {Array.from({ length: t.rating }).map(() => (
-                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                <svg class="w-4 h-4" style="fill:#F2A93B;" viewBox="0 0 20 20">
+                  <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                </svg>
               ))}
-              <span class="text-gray-400 text-sm ml-1">{t.rating}/5</span>
+              <span class="text-gray-400 text-xs ml-1">{t.rating} / 5</span>
             </div>
-            <p class="font-display text-gray-900 text-lg" style="letter-spacing:0.03em;">"{t.name.split(' ')[0]}'s Review"</p>
+            <!-- Label -->
+            <p class="font-bold text-gray-900 text-lg">"{t.name.split(' ')[0]}"</p>
           </div>
 
-          <p class="text-gray-600 leading-relaxed flex-1 mb-5 text-sm italic text-center">"{t.text}"</p>
+          <!-- Quote -->
+          <p class="text-base leading-relaxed text-gray-500 text-center flex-1 italic">
+            "{t.quote}"
+          </p>
 
-          <div class="flex items-center justify-center gap-2 pt-4 border-t border-gray-100">
-            <p class="font-semibold text-gray-900 text-sm">{t.name}</p>
-            <span class="text-gray-300">·</span>
-            <p class="text-gray-400 text-xs">{t.location}</p>
-          </div>
+          <!-- Name below -->
+          <p class="text-center font-semibold text-gray-800 mt-4 text-sm">{t.name}</p>
         </div>
       ))}
     </div>

@@ -1,0 +1,107 @@
+---
+import content from '../data/content.json';
+const { business, nav, social } = content;
+---
+
+<!-- LEVEL 1: Black top bar -->
+<div style="background:#0f0f0f; height:40px;" class="w-full">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 h-full flex items-center justify-between">
+
+    <!-- Left: social icons -->
+    <div class="flex items-center gap-4">
+      <!-- Facebook -->
+      <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="Facebook">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </a>
+      <!-- Twitter/X -->
+      <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="Twitter">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+      <!-- Instagram -->
+      <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="Instagram">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="none" stroke="currentColor" stroke-width="2"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </a>
+      <!-- YouTube -->
+      <a href="#" class="text-gray-400 hover:text-white transition-colors" aria-label="YouTube">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#0f0f0f"/></svg>
+      </a>
+    </div>
+
+    <!-- Right: utility links -->
+    <div class="hidden md:flex items-center gap-5">
+      <a href="#" class="text-gray-400 hover:text-white text-xs transition-colors">FAQs</a>
+      <a href="#" class="text-gray-400 hover:text-white text-xs transition-colors">Safety Policy</a>
+      <a href="#" class="text-gray-400 hover:text-white text-xs transition-colors">Privacy Policy</a>
+      <a href="/contact" class="text-gray-400 hover:text-white text-xs transition-colors">Contact Us</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- LEVEL 2: Yellow navbar -->
+<nav style="background:#F2A93B; height:80px;" class="w-full sticky top-0 z-50 shadow-md">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 h-full flex items-center justify-between">
+
+    <!-- Logo left -->
+    <a href="/" class="flex items-center gap-2 flex-shrink-0">
+      <!-- Hammer icon -->
+      <svg class="w-7 h-7" viewBox="0 0 32 32" fill="none">
+        <path d="M8 24L20 12" stroke="#0f0f0f" stroke-width="3" stroke-linecap="round"/>
+        <rect x="17" y="3" width="11" height="7" rx="1.5" fill="#0f0f0f" transform="rotate(45 17 3)"/>
+      </svg>
+      <span class="font-bold text-xl text-black tracking-tight">Handyman</span>
+    </a>
+
+    <!-- Nav center -->
+    <ul class="hidden lg:flex items-center gap-8">
+      {nav.map((item) => (
+        <li>
+          <a
+            href={item.href}
+            class="text-black font-semibold text-sm hover:underline underline-offset-4 transition-all"
+          >
+            {item.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <!-- Phone CTA right: black button -->
+    <a
+      href={business.phoneHref}
+      style="background:#0f0f0f;"
+      class="hidden lg:flex items-center gap-2 text-white font-bold text-sm px-5 py-2.5 hover:bg-gray-800 transition-colors"
+    >
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+      </svg>
+      {business.phone}
+    </a>
+
+    <!-- Mobile menu button -->
+    <button id="mob-toggle" class="lg:hidden p-2" aria-label="Menu">
+      <svg class="w-6 h-6" fill="none" stroke="#0f0f0f" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5"/>
+      </svg>
+    </button>
+
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mob-menu" class="hidden lg:hidden bg-yellow-400 border-t border-yellow-500 px-6 py-4 space-y-3">
+    {nav.map((item) => (
+      <a href={item.href} class="block text-black font-semibold text-sm py-1">{item.label}</a>
+    ))}
+    <a href={business.phoneHref} class="block bg-black text-white text-center font-bold text-sm py-2.5 mt-2">
+      {business.phone}
+    </a>
+  </div>
+
+</nav>
+
+<script is:inline>
+  document.getElementById('mob-toggle').addEventListener('click', function() {
+    var m = document.getElementById('mob-menu');
+    m.classList.toggle('hidden');
+  });
+</script>

@@ -1,101 +1,118 @@
 ---
 import content from '../data/content.json';
-const c = content.contact;
-const hours = content.hours;
-const social = content.social;
-const currentYear = new Date().getFullYear();
+const { business, social, footerLinks } = content;
+const year = new Date().getFullYear();
 ---
 
-<!-- Pre-footer amber bar like WP theme -->
-<div class="grain" style="background: #0a0a0a; padding: 1.25rem 0;">
-  <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 flex flex-col sm:flex-row items-center justify-between gap-4">
-    <p class="text-gray-400 text-sm font-medium">Highly Qualified, Time Served Professional Handymen</p>
-    <div class="flex items-center gap-3">
-      <a href={c.phoneClick} class="flex items-center gap-2 text-white font-semibold text-sm">
-        <svg class="w-4 h-4" style="color:var(--amber);" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
-        {c.phoneDisplay}
-      </a>
-    </div>
+<!-- FOOTER TOP BAR: black -->
+<div style="background:#0f0f0f;" class="w-full">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+    <p class="text-white text-sm font-medium">
+      Highly Qualified, Time Served Professional Handyman
+    </p>
+    <a
+      href={business.phoneHref}
+      class="flex items-center gap-2 text-white font-bold text-sm hover:text-yellow-400 transition-colors"
+    >
+      <svg class="w-4 h-4" style="color:#F2A93B;" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+      </svg>
+      {business.phone}
+    </a>
   </div>
 </div>
 
-<!-- Main footer: amber bg like WP theme -->
-<footer style="background: var(--amber);" class="text-black pb-16 md:pb-0">
+<!-- MAIN FOOTER: yellow -->
+<footer style="background:#F2A93B;">
 
-  <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-10">
-    <div class="flex flex-col sm:flex-row items-center justify-between gap-6 mb-8 pb-8 border-b border-black/10">
-      <!-- Logo -->
-      <a href="/" class="flex items-center gap-3">
-        <svg viewBox="0 0 32 32" fill="none" class="w-7 h-7 flex-shrink-0">
-          <rect x="18" y="2" width="10" height="7" rx="1.5" fill="#000" transform="rotate(45 18 2)"/>
-          <rect x="4" y="16" width="16" height="5" rx="1.5" fill="#000" transform="rotate(45 4 16)"/>
-        </svg>
-        <span class="font-display text-black" style="font-size:1.4rem; letter-spacing:0.06em;">{content.shortName.toUpperCase()}</span>
+  <!-- Logo + CTA row -->
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 pt-8 pb-6 flex flex-col sm:flex-row items-center justify-between gap-4 border-b border-black/10">
+    <a href="/" class="flex items-center gap-2">
+      <svg class="w-7 h-7" viewBox="0 0 32 32" fill="none">
+        <path d="M8 24L20 12" stroke="#0f0f0f" stroke-width="3" stroke-linecap="round"/>
+        <rect x="17" y="3" width="11" height="7" rx="1.5" fill="#0f0f0f" transform="rotate(45 17 3)"/>
+      </svg>
+      <span class="font-bold text-xl text-black tracking-tight">Handyman</span>
+    </a>
+    <div class="flex gap-3">
+      <a
+        href="/contact"
+        style="background:#0f0f0f;"
+        class="text-white font-bold text-sm px-5 py-2.5 hover:bg-gray-800 transition-colors"
+      >
+        Chat Directly With Us
       </a>
-      <!-- CTA buttons like WP footer -->
-      <div class="flex gap-3">
-        <a href="/contact" class="px-5 py-2.5 bg-black text-white font-bold text-sm tracking-wide hover:bg-gray-800 transition-colors">
-          Chat Directly With Us
-        </a>
-        <a href="/contact" class="px-5 py-2.5 border-2 border-black text-black font-bold text-sm tracking-wide hover:bg-black hover:text-white transition-colors">
-          Book An Appointment
-        </a>
-      </div>
-    </div>
-
-    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-8">
-      <!-- Col 1 -->
-      <div>
-        <h3 class="text-black text-xs font-bold uppercase tracking-wider mb-4">Quick Links</h3>
-        <ul class="space-y-2">
-          <li><a href="/" class="text-black/70 hover:text-black text-sm transition-colors">Home</a></li>
-          <li><a href="/services" class="text-black/70 hover:text-black text-sm transition-colors">Services</a></li>
-          <li><a href="/about" class="text-black/70 hover:text-black text-sm transition-colors">About Us</a></li>
-          <li><a href="/contact" class="text-black/70 hover:text-black text-sm transition-colors">Contact</a></li>
-        </ul>
-      </div>
-
-      <!-- Col 2 -->
-      <div>
-        <h3 class="text-black text-xs font-bold uppercase tracking-wider mb-4">Services</h3>
-        <ul class="space-y-2">
-          {content.services.map((s) => (
-            <li>
-              <a href={`/services#${s.id}`} class="text-black/70 hover:text-black text-sm transition-colors">
-                {s.name}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      <!-- Col 3 -->
-      <div>
-        <h3 class="text-black text-xs font-bold uppercase tracking-wider mb-4">Legal</h3>
-        <ul class="space-y-2">
-          <li><a href="/contact" class="text-black/70 hover:text-black text-sm transition-colors">FAQs</a></li>
-          <li><a href="/contact" class="text-black/70 hover:text-black text-sm transition-colors">Safety Policy</a></li>
-          <li><a href="/contact" class="text-black/70 hover:text-black text-sm transition-colors">Privacy Policy</a></li>
-          <li><a href="/contact" class="text-black/70 hover:text-black text-sm transition-colors">Contact Us</a></li>
-        </ul>
-      </div>
-
-      <!-- Col 4: Social -->
-      <div>
-        <h3 class="text-black text-xs font-bold uppercase tracking-wider mb-4">Follow Us</h3>
-        <ul class="space-y-2">
-          {social.facebook && <li><a href={social.facebook} target="_blank" rel="noopener noreferrer" class="text-black/70 hover:text-black text-sm transition-colors flex items-center gap-2">Like Us On Facebook ↗</a></li>}
-          {social.instagram && <li><a href={social.instagram} target="_blank" rel="noopener noreferrer" class="text-black/70 hover:text-black text-sm transition-colors flex items-center gap-2">Follow On Instagram ↗</a></li>}
-          {social.google && <li><a href={social.google} target="_blank" rel="noopener noreferrer" class="text-black/70 hover:text-black text-sm transition-colors flex items-center gap-2">Follow On Twitter ↗</a></li>}
-          {social.yelp && <li><a href={social.yelp} target="_blank" rel="noopener noreferrer" class="text-black/70 hover:text-black text-sm transition-colors flex items-center gap-2">Follow On LinkedIn ↗</a></li>}
-        </ul>
-      </div>
+      <a
+        href="/contact"
+        class="border-2 border-black text-black font-bold text-sm px-5 py-2.5 hover:bg-black hover:text-white transition-colors"
+      >
+        Book An Appointment
+      </a>
     </div>
   </div>
 
+  <!-- 4 column grid -->
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-10 grid grid-cols-2 lg:grid-cols-4 gap-8">
+
+    <!-- Col 1: Logo + description -->
+    <div>
+      <h4 class="text-black text-xs font-bold uppercase tracking-wider mb-4">Services</h4>
+      <ul class="space-y-2">
+        {footerLinks.services.map((link) => (
+          <li>
+            <a href={link.href} class="text-black/70 hover:text-black text-sm transition-colors">
+              {link.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <!-- Col 2: Testimonials + misc -->
+    <div>
+      <h4 class="text-black text-xs font-bold uppercase tracking-wider mb-4">Quick Links</h4>
+      <ul class="space-y-2">
+        {footerLinks.quickLinks.map((link) => (
+          <li>
+            <a href={link.href} class="text-black/70 hover:text-black text-sm transition-colors">
+              {link.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <!-- Col 3: Legal links -->
+    <div>
+      <h4 class="text-black text-xs font-bold uppercase tracking-wider mb-4">Legal</h4>
+      <ul class="space-y-2">
+        <li><a href="#" class="text-black/70 hover:text-black text-sm transition-colors">FAQs</a></li>
+        <li><a href="#" class="text-black/70 hover:text-black text-sm transition-colors">Safety Policy</a></li>
+        <li><a href="#" class="text-black/70 hover:text-black text-sm transition-colors">Privacy Policy</a></li>
+        <li><a href="/contact" class="text-black/70 hover:text-black text-sm transition-colors">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Col 4: Social links -->
+    <div>
+      <h4 class="text-black text-xs font-bold uppercase tracking-wider mb-4">Follow Us</h4>
+      <ul class="space-y-2">
+        <li><a href="#" class="text-black/70 hover:text-black text-sm transition-colors">Like Us On Facebook ↗</a></li>
+        <li><a href="#" class="text-black/70 hover:text-black text-sm transition-colors">Follow Us On Twitter ↗</a></li>
+        <li><a href="#" class="text-black/70 hover:text-black text-sm transition-colors">Follow Us On Instagram ↗</a></li>
+        <li><a href="#" class="text-black/70 hover:text-black text-sm transition-colors">Follow Us On LinkedIn ↗</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Footer bottom: copyright -->
   <div class="border-t border-black/10">
-    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-4">
-      <p class="text-black/60 text-xs text-center">&copy; {currentYear} {content.footer.copyright}</p>
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 py-4">
+      <p class="text-black/60 text-xs text-center">
+        &copy; {year} ReliableFix Handyman Services. All rights reserved.
+      </p>
     </div>
   </div>
+
 </footer>
